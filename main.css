@@ -1,0 +1,301 @@
+:root{
+--brand-primary:#A30000;
+--brand-secondary:#F8F0E3;
+--accent-gold:#D4AF37;
+--text-dark:#333333;
+--text-light:#ffffff;
+--font-heading:'Merriweather',serif;
+--font-body:'Open Sans',sans-serif;
+--border-radius-lg:12px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:var(--font-body);
+color:var(--text-dark);
+line-height:1.6;
+overflow-x:hidden;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-family:var(--font-heading);
+font-size:2.8rem;
+margin-bottom:3rem;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+
+background:
+linear-gradient(
+    rgba(0,0,0,.55),
+    rgba(0,0,0,.55)
+),
+url("https://picsum.photos/id/1015/1600/900");
+
+background-size:cover;
+background-position:center;
+
+
+}
+
+.hero-content{
+color:white;
+max-width:900px;
+padding:2rem;
+}
+
+.hero-content h1{
+font-size:clamp(3rem,6vw,5rem);
+margin-bottom:1rem;
+text-shadow:0 4px 15px rgba(0,0,0,.4);
+}
+
+.hero-content h2{
+font-size:1.4rem;
+margin-bottom:2rem;
+}
+
+.countdown{
+font-size:1.5rem;
+color:var(--accent-gold);
+font-weight:700;
+margin-bottom:2rem;
+}
+
+.cta-btn{
+background:var(--brand-primary);
+color:white;
+border:none;
+padding:1rem 2rem;
+border-radius:var(--border-radius-lg);
+cursor:pointer;
+font-weight:700;
+text-transform:uppercase;
+transition:.3s;
+}
+
+.cta-btn:hover{
+transform:translateY(-4px);
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+/* AUTHORS */
+
+.authors-section{
+padding:6rem 0;
+background:#fff;
+}
+
+.authors-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:2rem;
+}
+
+.author-card{
+background:white;
+padding:2rem;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.author-card:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.author-img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin:auto;
+border:3px solid var(--accent-gold);
+}
+
+.author-card h3{
+margin:1rem 0;
+font-family:var(--font-heading);
+}
+
+.profile-btn{
+color:var(--brand-primary);
+cursor:pointer;
+font-weight:600;
+}
+
+.full-bio{
+display:none;
+margin-top:1rem;
+}
+
+/* SCHEDULE */
+
+.schedule-section{
+padding:6rem 0;
+background:var(--brand-secondary);
+}
+
+.schedule-list{
+list-style:none;
+max-width:800px;
+margin:auto;
+}
+
+.schedule-list li{
+background:white;
+padding:1rem 1.5rem;
+margin-bottom:1rem;
+border-left:5px solid var(--accent-gold);
+border-radius:8px;
+}
+
+.schedule-list span{
+color:var(--brand-primary);
+font-weight:bold;
+}
+
+/* RSVP */
+
+.registration-section{
+padding:6rem 0;
+}
+
+#rsvpForm{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:1rem;
+}
+
+#rsvpForm input{
+padding:1rem;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:1rem;
+}
+
+#rsvpForm input:focus{
+outline:none;
+border-color:var(--brand-primary);
+}
+
+/* VENUE */
+
+.venue-section{
+padding:6rem 0;
+background:var(--brand-secondary);
+text-align:center;
+}
+
+.venue-section h3{
+margin-bottom:1rem;
+font-family:var(--font-heading);
+}
+
+.venue-section p{
+margin-bottom:1.5rem;
+}
+
+.venue-section iframe{
+width:100%;
+max-width:1000px;
+height:450px;
+border:none;
+border-radius:12px;
+margin:2rem auto;
+display:block;
+box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+.parking-info{
+max-width:700px;
+margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:1.5rem;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1199px){
+
+
+.authors-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.authors-grid{
+    grid-template-columns:1fr;
+}
+
+.hero-content h1{
+    font-size:2.3rem;
+}
+
+.hero-content h2{
+    font-size:1rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
+.countdown{
+    font-size:1.1rem;
+}
+
+.cta-btn{
+    width:100%;
+}
+
+.venue-section iframe{
+    height:300px;
+}
+
+
+}
